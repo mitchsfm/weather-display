@@ -1,0 +1,7 @@
+{
+  "version": "1.26",
+  "url": "https://raw.githubusercontent.com/mitchsfm/weather-display/main/firmware/CYD7_Weather.bin",
+  "size": 1750704,
+  "sha256": "8815b8965d8d301d759e3a786d48e54ac42ddd5134a1ca315bfb6a3fa43ebca0",
+  "notes": "Automatic updates, radar loop, beach page, official NWS warnings."
+}
